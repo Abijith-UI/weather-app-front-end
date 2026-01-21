@@ -1,0 +1,51 @@
+.card {
+  width: 360px;
+  margin: 100px auto;
+  padding: 25px;
+  border-radius: 16px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  white-space: nowrap;   /* 👈 forces single line */
+  text-align: center;
+  font-size: 22px;       /* adjust if needed */
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #4a6cf7;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #364fc7;
+}
+
+.loading {
+  margin-top: 15px;
+  color: #555;
+}
+
+.error {
+  margin-top: 15px;
+  color: red;
+}
+
+.result {
+  margin-top: 20px;
+}

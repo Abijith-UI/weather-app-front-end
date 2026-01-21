@@ -1,0 +1,21 @@
+<div class="card">
+  <h1>🌤️ Banglore Live Weather</h1>
+
+  <input
+    type="text"
+    placeholder="Enter city"
+    [(ngModel)]="city"
+  />
+
+  <button (click)="fetchWeather()">Get Weather</button>
+
+  <p class="loading" *ngIf="loading">Fetching live data...</p>
+  <p class="error" *ngIf="error">{{ error }}</p>
+
+  <div class="result" *ngIf="weather">
+    <p>🏙️ <strong>City:</strong> {{ weather.city }}</p>
+    <p>☁️ <strong>Condition:</strong> {{ weather.condition }}</p>
+    <p>💧 <strong>Humidity:</strong> {{ weather.humidity }} %</p>
+    <p>🌡️ <strong>Temperature:</strong> {{ weather.temperature }} °C</p>
+  </div>
+</div>
